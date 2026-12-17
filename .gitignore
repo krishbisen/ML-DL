@@ -19,3 +19,59 @@ Thumbs.db
 
 # Local logs
 *.log
+
+# ---------------- Large binaries (keep repo small) ----------------
+
+# Videos / animations
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.gif
+*.flv
+
+# Datasets & data files
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.db
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# Documents
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+*.keras
+*.joblib
+
+# Very large images & misc binaries
+*.lnk
+*.iso
